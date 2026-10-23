@@ -1,0 +1,29 @@
+{
+  "kind": "kard.v1",
+  "name": "glampos",
+  "title": "GLAMPOS",
+  "retires": "site automation for small stays",
+  "category": "Bookings, forms and marketing",
+  "license": "MIT",
+  "live": "https://sjgant80-hub.github.io/glampos/",
+  "repo": "https://github.com/sjgant80-hub/glampos",
+  "studs": {
+    "brain": {
+      "how": "inline",
+      "version": "3.1.0"
+    },
+    "mesh": {
+      "device": true,
+      "peer": false
+    },
+    "memory": {
+      "indexeddb": false,
+      "localstorage": true
+    },
+    "proof": {
+      "workflows": 0,
+      "tests": 1
+    }
+  },
+  "fits": false
+}
