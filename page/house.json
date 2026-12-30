@@ -1,0 +1,82 @@
+{
+ "name": "GLAMPOS",
+ "title": "GLAMPOS · every booking in one place, no double-bookings",
+ "light": true,
+ "description": "GLAMPOS puts every booking site in one view, catches clashes before you confirm, and writes guest replies from your real facts.",
+ "eyebrow": "GLAMPOS · for glampsites and small stays",
+ "h1": "Every booking in one place. <em>No double-bookings.</em>",
+ "sub": "4 booking sites in one view, clashes caught before you confirm, and guest replies written from your real facts. All from your phone.",
+ "button": "See the booking guard",
+ "go": "#glass-wrap",
+ "claim": "Run the whole site <b>from your pocket.</b>",
+ "use": "It just caught a clash. <b>Fix it with one press.</b>",
+ "stats": [
+  {
+   "n": "4",
+   "lab": "booking sites in <b>one view</b>: Airbnb, Booking.com, Roost and your own.",
+   "src": "glampos.mjs",
+   "what": "the engine"
+  },
+  {
+   "n": "0",
+   "lab": "messages sent <b>without your say-so</b>.",
+   "src": "glampos.mjs",
+   "what": "the engine"
+  },
+  {
+   "n": "8",
+   "lab": "jobs in one hub: guard, bookings, replies, cleaning, listing, AI search, social, facts.",
+   "src": "#go-deeper",
+   "what": "see them all"
+  }
+ ],
+ "glass": [
+  "id=\"guardCard\"",
+  "id=\"bookings\"",
+  "id=\"replies\"",
+  "id=\"geoBtn\""
+ ],
+ "titles": {
+  "Turnover schedule": "Cleaning, planned for you",
+  "You're also listed free on Roost": "Your free listing on Roost",
+  "Posts from your real availability": "Posts written from your free nights",
+  "Everything reads from here": "Put your own site in"
+ },
+ "css": "",
+ "steps": [
+  "Open “Put your own site in” below and type your site’s name and facts.",
+  "The guard shows any clash. Press which booking to keep.",
+  "Read the guest reply it wrote, then send it."
+ ],
+ "stack": [
+  {
+   "name": "The guard",
+   "line": "Finds two guests in one bed before you confirm."
+  },
+  {
+   "name": "The calendar",
+   "line": "Every site’s bookings in one list."
+  },
+  {
+   "name": "The replies",
+   "line": "Written from your facts, and sent by you."
+  },
+  {
+   "name": "The cleaning",
+   "line": "Every checkout makes its own cleaning job."
+  },
+  {
+   "name": "The listing",
+   "line": "A free page on Roost, from the same facts."
+  },
+  {
+   "name": "The AI pack",
+   "line": "So people asking an AI for a stay find you."
+  }
+ ],
+ "record": [
+  "<b>Fox &amp; Fern</b> is the example site it opens with. Put your own details in and it becomes yours.",
+  "<b>Bookings arrive by iCal,</b> the free feed each site gives you, every few minutes.",
+  "<b>A test record</b> for the engine is <span class=\"wait\">sealing now</span>."
+ ]
+}
